@@ -2,8 +2,5 @@ Welcome to the daily wiki!
 
 It's temporary site, but this is our project for database in this app
 
-![daily_database (4)](https://github.com/user-attachments/assets/aec09d7a-6a6e-4430-b336-46317a735a8b)
 
-
-
-
+![daily_database (5)](https://github.com/user-attachments/assets/100d8404-f6b1-4b12-b14d-f7f41c70c18b)
